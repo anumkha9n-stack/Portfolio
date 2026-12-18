@@ -2,7 +2,7 @@
 
 A responsive, animated personal portfolio built with plain HTML, CSS and JavaScript (no build step).
 
-**Live site:** https://anumkha9n-stack.github.io/portfolio/
+**Live site:** https://anumkha9n-stack.github.io/Portfolio/
 **Repository:** https://github.com/anumkha9n-stack/portfolio
 
 ## Features
